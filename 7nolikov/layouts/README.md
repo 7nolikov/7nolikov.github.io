@@ -8,6 +8,8 @@ is updated or replaced.
 - `partials/head.html` — `site.Author` was removed in Hugo >= 0.155; uses
   `site.Params.author.name` instead (the site sets `[params.author]` in `hugo.toml`).
 - `404.html` — same `site.Author` removal; uses `site.Params.author.email`.
+- `partials/footer.html`, `partials/head/jsonld/license.html` — `site.Data` was removed in
+  newer Hugo (0.172.3 refuses it); both use `hugo.Data`.
 - `partials/svg/*.html` — every theme svg partial does `{{ .class | default "…" }}`,
   but the theme's render hooks call them with a non-map context. Hugo >= 0.154 errors on
   `.class` of a string, and under concurrent rendering (the theme's
