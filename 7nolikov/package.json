@@ -1,5 +1,5 @@
 {
   "dependencies": {
-    "vis-network": "^10.1.5"
+    "vis-network": "^10.3.19"
   }
 }
